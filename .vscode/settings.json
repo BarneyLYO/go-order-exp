@@ -1,0 +1,5 @@
+{
+  "yaml.schemas": {
+    "openapi:v3": "file:///Users/barney/Barney/workspace/go-project/go-order-exp/api/openapi/order.yml"
+  }
+}
